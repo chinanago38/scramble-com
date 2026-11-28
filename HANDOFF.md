@@ -1,4 +1,5 @@
 # HANDOFF
+- 2026-11-29 全面の写真を1枚ずつ目で見て点検し、主題と違う写真（那覇の面のT-4、運営の面の輸送機、同じ構図の展示機など）を外して差し替えた（面ごとの割り当ては tools/design/curate.json）。次：足す面は curate.json に写真を書く。
 - 2026-11-29 メニューの面（運営の5面）に Wikimedia Commons の写真を置き、配色・見出し・メニュー・フッターを作り直した（2d59119・割り当ては tools/design/photos.json）。次：画像の webp 化は取り込みの許可の後。
 - 2026-11-29 本文をカード・表・流れの図の形に組み替えた（tools/design.py と assets/design.css。本文の字は変えていない）。次：スマホの見え方の確かめ。
 - 2026-11-28 トップのヒーローに3Dちんあなご入りの絵（assets/img/top-hero-chinanago-*.webp・Higgsfield 1枚 0.5クレジット・job fb04db04-b9cd-4153-9212-bdfd216ad4fb・tools/build.py の art_hero）。次：作り直すときは運営者に見せてから。
