@@ -8,10 +8,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from data import YEARS, COUNTRY, MONTHS, M2025, M2026, M2026_ASOF, M2026_ASOF_DATE, SOURCES, NAHA_LIVES, CHANNEL_URL, CHANNEL_LIVE
 from data import KOMATSU_RUNWAY, KOMATSU_SCRAMBLE_MILESTONE, KOMATSU_FIRST_F35A, KOMATSU_PASSENGERS_2024, TERRITORIAL_SEA_NM
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import design
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://xn--pckta2g7cl0c.com"
 SITE = "スクランブル.com"
-CSS_VER = "20261128a"
+CSS_VER = "20261129a"
 AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1061443138303693" crossorigin="anonymous"></script>'
 NAV = [("那覇のスクランブル", "/naha/"), ("最新の回数", "/latest/"), ("年度別の推移", "/data/"), ("国・地域別", "/country/"), ("方面隊別", "/houmentai/"), ("スクランブルとは", "/shikumi/")]
 esc = html.escape
@@ -254,6 +256,7 @@ def render(url, title, desc, body):
 <meta property="og:type" content="{'website' if url == '/' else 'article'}">
 <meta property="og:url" content="{DOMAIN}{url}">
 <link rel="stylesheet" href="/assets/style.css?v={CSS_VER}">
+<link rel="stylesheet" href="/assets/design.css?v={CSS_VER}">
 {AD}
 </head>
 <body>
@@ -263,7 +266,7 @@ def render(url, title, desc, body):
 </div></header>
 
 <main><div class="wrap">
-{crumb}{hero}{blockify(link_cards(main_part))}{src}
+{crumb}{hero}{design.apply(url, blockify(link_cards(main_part)))}{src}
 </div></main>
 
 <footer class="site"><div class="wrap">
