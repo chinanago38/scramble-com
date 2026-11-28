@@ -275,3 +275,9 @@ ol.steps li::before{content:counter(st);position:absolute;left:12px;top:10px;wid
 .page-hero .credit a{color:#dbe6f2}
 .card.has-thumb{padding-top:0;overflow:hidden}
 .card .thumb{display:block;width:calc(100% + 36px);max-width:none;margin:0 -18px 12px;aspect-ratio:16/9;object-fit:cover}
+/* フッターの右端のちんあなごマーク（2026-11-29） */
+footer.site .foot{display:flex;align-items:flex-end;gap:16px}
+footer.site .ft{flex:1;min-width:0}
+footer.site .mark{flex:none;width:80px;height:80px;display:block;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
+@media(max-width:640px){footer.site .mark{width:64px;height:64px}}
+footer.site .ft p:nth-of-type(2),footer.site .ft p:nth-of-type(3){margin:10px 0}

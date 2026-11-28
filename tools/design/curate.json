@@ -276,77 +276,27 @@
  },
  "/contact/": {
   "hero": null,
-  "sec": [
-   {
-    "head": "",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Keen_Sword_25-_F-35A_Lightning_II_Aircraft_from_JASDF_Conduct_Flight_Operations_at_MCAS_Iwakuni_%288754751%29.jpg/960px-Keen_Sword_25-_F-35A_Lightning_II_Aircraft_from_JASDF_Conduct_Flight_Operations_at_MCAS_Iwakuni_%288754751%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Keen_Sword_25-_F-35A_Lightning_II_Aircraft_from_JASDF_Conduct_Flight_Operations_at_MCAS_Iwakuni_(8754751).jpg",
-    "author": "U.S. Marine Corps photo by Lance Cpl. Madison Sharpe",
-    "license": "パブリックドメイン",
-    "licenseUrl": "",
-    "alt": "滑走路を進む航空自衛隊のF-35A（2024年10月の日米共同訓練）"
-   }
-  ],
+  "sec": [],
   "gallery": []
  },
  "/disclaimer/": {
   "hero": null,
-  "sec": [
-   {
-    "head": "",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/JASDF_F-2_fighters.JPG/960px-JASDF_F-2_fighters.JPG",
-    "page": "https://commons.wikimedia.org/wiki/File:JASDF_F-2_fighters.JPG",
-    "author": "Nichelle Griffiths, U.S. Air Force",
-    "license": "パブリックドメイン",
-    "licenseUrl": "",
-    "alt": "アンダーセン空軍基地に並んだ航空自衛隊のF-2"
-   }
-  ],
+  "sec": [],
   "gallery": []
  },
  "/editorial-policy/": {
   "hero": null,
-  "sec": [
-   {
-    "head": "",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/JASDF_equipment_Boeing_E-767_%285%29.jpg/960px-JASDF_equipment_Boeing_E-767_%285%29.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:JASDF_equipment_Boeing_E-767_(5).jpg",
-    "author": "Japan Air Self-Defense Force",
-    "license": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-    "alt": "飛行する航空自衛隊の早期警戒管制機E-767"
-   }
-  ],
+  "sec": [],
   "gallery": []
  },
  "/operator/": {
   "hero": null,
-  "sec": [
-   {
-    "head": "",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/JASDF_E-2D_taxies_at_Andersen_during_Cope_North_2025.jpg/960px-JASDF_E-2D_taxies_at_Andersen_during_Cope_North_2025.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:JASDF_E-2D_taxies_at_Andersen_during_Cope_North_2025.jpg",
-    "author": "U.S. Air Force photo by Senior Airman Johnny Diaz",
-    "license": "パブリックドメイン",
-    "licenseUrl": "",
-    "alt": "地上を進む航空自衛隊の早期警戒機E-2D（2025年2月、グアム）"
-   }
-  ],
+  "sec": [],
   "gallery": []
  },
  "/privacy/": {
   "hero": null,
-  "sec": [
-   {
-    "head": "",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/JASDF_E-2D_%2851-3480%29_right_side_view_at_MCAS_Iwakuni_May_4%2C_2025.jpg/960px-JASDF_E-2D_%2851-3480%29_right_side_view_at_MCAS_Iwakuni_May_4%2C_2025.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:JASDF_E-2D_(51-3480)_right_side_view_at_MCAS_Iwakuni_May_4,_2025.jpg",
-    "author": "Hunini",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "alt": "展示されたE-2D早期警戒機の右側面（2025年5月、岩国）"
-   }
-  ],
+  "sec": [],
   "gallery": []
  },
  "/": {
