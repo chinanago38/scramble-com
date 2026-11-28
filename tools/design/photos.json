@@ -1,0 +1,42 @@
+{
+ "/operator/": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/JASDF_C-2_Transport_02.jpg/960px-JASDF_C-2_Transport_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JASDF_C-2_Transport_02.jpg",
+  "author": "航空自衛隊",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "alt": "飛行する航空自衛隊のC-2輸送機"
+ },
+ "/contact/": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rader_site.JPG/960px-Rader_site.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Rader_site.JPG",
+  "author": "100yen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "alt": "山の上のレーダーの施設"
+ },
+ "/disclaimer/": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/JASDF_F-2_fighters.JPG/960px-JASDF_F-2_fighters.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:JASDF_F-2_fighters.JPG",
+  "author": "Nichelle Griffiths, U.S. Air Force",
+  "license": "パブリックドメイン",
+  "licenseUrl": "",
+  "alt": "駐機場に並ぶ航空自衛隊のF-2戦闘機"
+ },
+ "/editorial-policy/": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/JASDF_equipment_Boeing_E-767_%285%29.jpg/960px-JASDF_equipment_Boeing_E-767_%285%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JASDF_equipment_Boeing_E-767_(5).jpg",
+  "author": "Japan Air Self-Defense Force",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "alt": "飛行する航空自衛隊のE-767早期警戒管制機"
+ },
+ "/privacy/": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Komatsu_airfield_aerial_photograph.jpg/960px-Komatsu_airfield_aerial_photograph.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Komatsu_airfield_aerial_photograph.jpg",
+  "author": "国土地理院",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "alt": "上空から見た小松飛行場"
+ }
+}
