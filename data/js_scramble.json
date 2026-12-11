@@ -1,6 +1,13 @@
 {
  "items": [
   {
+   "date": "2026-12-11",
+   "title": "2026年12月11日公表月間緊急発進状況について（令和８年１１月）",
+   "url": "https://www.mod.go.jp/js/pdf/2026/p20261211_06.pdf",
+   "text": "data/js_scramble/p20261211_06.txt",
+   "auto": "error:月数が合わない: 北朝鮮"
+  },
+  {
    "date": "2026-11-13",
    "title": "2026年11月13日公表月間緊急発進状況について（令和８年１０月）",
    "url": "https://www.mod.go.jp/js/pdf/2026/p20261113_06.pdf",
@@ -729,5 +736,5 @@
    "url": "https://www.mod.go.jp/js/pdf/2012/p20120119.pdf"
   }
  ],
- "updated": "2026-11-26T06:27Z"
+ "updated": "2026-12-11T18:11Z"
 }
