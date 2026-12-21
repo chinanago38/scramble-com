@@ -23,10 +23,14 @@ def parse(text):
                 if len(vals) == 13:
                     return i, vals
         raise ValueError(f"行が見つからない: {label}")
-    def nums(vals):
+    def nums(vals, n=None):
+        # n＝「回数」の行で数えた月数。国の行で、その月の中に「－回」（0を－で書く行がある・2026年11月の北朝鮮）があれば0として数える。
+        # 推測で埋めない：下の検算（国の合計＝方面隊の合計＝全体、行の合計列）が合わなければ、これまでどおり失敗して古い月のまま残る。
         months = []
-        for v in vals[:12]:
-            if v == "-": break
+        for idx, v in enumerate(vals[:12]):
+            if v == "-":
+                if n is not None and idx < n: months.append(0); continue
+                break
             months.append(int(v))
         return months, int(vals[12])
     out, totals = {}, {}
@@ -42,7 +46,7 @@ def parse(text):
         if not m: continue
         name = m.group(1)
         if name == "合計": break
-        _, v = row(re.escape(name), ci); out[name], totals[name] = nums(v); countries.append(name)
+        _, v = row(re.escape(name), ci); out[name], totals[name] = nums(v, len(out["合計"])); countries.append(name)
     n = len(out["合計"])
     # 検算
     for k, ms in out.items():
