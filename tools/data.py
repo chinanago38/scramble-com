@@ -93,6 +93,9 @@ SOURCES = {
     "mlit2020": ("国土交通省「那覇空港滑走路増設事業の供用について」（2019年11月26日）", "https://www.mlit.go.jp/report/press/kouku06_hh_000028.html"),
     "mlit2020pdf": ("国土交通省 航空局「那覇空港滑走路増設事業の供用について」資料（PDF）", "https://www.mlit.go.jp/report/press/content/001317766.pdf"),
     "nahakitei": ("国土交通省大阪航空局「那覇空港供用規程」", "https://www.cab.mlit.go.jp/wcab/file/nahar3.3.25.pdf"),
+    "icao_convention": ("国際民間航空機関（ICAO）「国際民間航空条約」Doc 7300（第9版）", "https://www.icao.int/sites/default/files/2024-12/7300_cons.pdf"),
+    "egov_territorial": ("e-Gov法令検索「領海及び接続水域に関する法律」（昭和52年法律第30号）", "https://laws.e-gov.go.jp/law/352AC0000000030"),
+    "egov_aviation": ("e-Gov法令検索「航空法」（昭和27年法律第231号）", "https://laws.e-gov.go.jp/law/327AC0000000231"),
     "js": ("統合幕僚監部 報道発表資料", "https://www.mod.go.jp/js/"),
 }
 
