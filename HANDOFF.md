@@ -1,4 +1,5 @@
 # HANDOFF
+- 2026-12-23 フッターのちんあなご編集部のマークに、トップ（/）へのリンク（class="mark-top"・読み上げ「トップへ」）を付けた（運営者の OK・作る元と本番の全ページ・大きさと位置は同じ）。次：なし
 - 2026-12-23 全ページに見えるパンくず（帯のすぐ下）と構造化データ（BreadcrumbList・WebPage、トップは WebSite・Organization）を入れた。印は class="pkz"・id="pkz-css"・id="pkz-ld"＝作り直しで消さない（build.js の最後で写す・push-files も写す）。道具と使い方：PC の D:/claudecode-work/pankuzu-1222/progress.md。次：なし。
 - 2026-12-22 AdSense 申請前の点検（手伝い adsense-apply-1222）：最新の回数の表の見出し（10月→最新の月）と南西の比べ方の文を直した（tools も）。条文を e-Gov で照合。次：AdSense の結果待ち。
 - 2026-12-22 AdSense 申請前の面を3本足した（/ryokuu/・/gaikoku-koukuuki/・/shicago-joyaku/・シカゴ条約の条約文と e-Gov の条文だけで書いた・mod.go.jp は開いていない・メニューに「領空と法律」・トップ/スクランブルとは/防空識別圏からリンク）。次：反映後に live.js で確認・IndexNow。
