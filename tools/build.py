@@ -92,7 +92,7 @@ def fill(body):
                                        [[n, f"{max(YEARS, key=lambda y: YEARS[y][i])}年度（{max(v[i] for v in YEARS.values()):,}回）",
                                          f"{min(YEARS, key=lambda y: YEARS[y][i])}年度（{min(v[i] for v in YEARS.values()):,}回）"]
                                         for i, n in [(1, "北部航空方面隊"), (2, "中部航空方面隊"), (3, "西部航空方面隊"), (4, "南西航空方面隊")]]),
-        "PACE_TABLE": lambda: table(["区分", "2026年度（4月〜10月）", "2025年度の同じ時期", "2025年度の1年間"],
+        "PACE_TABLE": lambda: table(["区分", f"2026年度（4月〜{len(M2026['合計'])+3 if len(M2026['合計'])<=9 else len(M2026['合計'])-9}月）", "2025年度の同じ時期", "2025年度の1年間"],
                                     [[k, sum(M2026[k]), sum(M2025[k][:len(M2026[k])]), sum(M2025[k])] for k in ["合計", "北空", "中空", "西空", "南西空", "中国", "ロシア"]]),
         "LATEST_TOTAL": lambda: f"{sum(M2026['合計']):,}",
         "LATEST_ASOF": lambda: M2026_ASOF,
