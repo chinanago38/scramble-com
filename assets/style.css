@@ -281,3 +281,8 @@ footer.site .ft{flex:1;min-width:0}
 footer.site .mark{flex:none;width:80px;height:80px;display:block;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
 @media(max-width:640px){footer.site .mark{width:64px;height:64px}}
 footer.site .ft p:nth-of-type(2),footer.site .ft p:nth-of-type(3){margin:10px 0}
+
+/* 2026-12-25 メニューは横すべりの1段（先頭はトップ） */
+nav.global{flex-wrap:nowrap;overflow-x:auto;min-width:0;max-width:100%;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:2px 0}
+nav.global::-webkit-scrollbar{display:none}
+nav.global a{flex:none;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px}
