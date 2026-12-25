@@ -14,7 +14,7 @@ import jikkyo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://xn--pckta2g7cl0c.com"
 SITE = "スクランブル.com"
-CSS_VER = "20261129e"
+CSS_VER = "20261225a"
 # GA4（このサイトの登録・2026-12-14 台帳237）
 GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-L7C3HMST1D"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-L7C3HMST1D');</script>"""
 AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1061443138303693" crossorigin="anonymous"></script>'
@@ -251,7 +251,7 @@ def render(url, title, desc, body):
     k = body.find('<section class="sources">')
     main_part, src = (body[:k], body[k:].replace('<section class="sources">', '<section class="sources block">')) if k >= 0 else (body, "")
     crumb = "" if url == "/" else f'<div class="crumb"><a href="/">{SITE}</a> › {esc(strip(m.group(1)) if m else title)}</div>\n'
-    nav = "".join(f'<a href="{u}">{t}</a>' for t, u in NAV)
+    nav = "".join(f'<a href="{u}">{t}</a>' for t, u in [("トップ", "/")] + NAV)
     return f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
