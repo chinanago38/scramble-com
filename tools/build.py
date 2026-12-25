@@ -10,6 +10,7 @@ from data import KOMATSU_RUNWAY, KOMATSU_SCRAMBLE_MILESTONE, KOMATSU_FIRST_F35A,
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import design
+import jikkyo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://xn--pckta2g7cl0c.com"
 SITE = "スクランブル.com"
@@ -19,6 +20,8 @@ GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-L7C3HMS
 AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1061443138303693" crossorigin="anonymous"></script>'
 NAV = [("那覇のスクランブル", "/naha/"), ("最新の回数", "/latest/"), ("年度別の推移", "/data/"), ("国・地域別", "/country/"), ("方面隊別", "/houmentai/"), ("スクランブルとは", "/shikumi/"), ("領空と法律", "/ryokuu/")]
 esc = html.escape
+
+FEED = f'<link rel="alternate" type="application/rss+xml" title="スクランブル発進の実況タイムライン" href="{DOMAIN}/jikkyo/feed.xml">\n'
 
 def strip(s):
     return re.sub(r"<[^>]+>", "", s).strip()
@@ -234,6 +237,10 @@ def link_cards(main):
         return '<div class="cards">' + "".join(out) + "</div>"
     return re.sub(r"<ul>(?:\s*<li><a href=(?:(?!</li>).)*</li>)+\s*</ul>", rep, main, flags=re.S)
 
+def home(url, out):
+    # トップの絵のすぐ下に実況タイムライン（tools/jikkyo.py・2026-12-25）
+    return out.replace("<!--SCJ-HERE-->", jikkyo.block()) if url == "/" else out
+
 def render(url, title, desc, body):
     body = src_links(fill(body))
     m = re.search(r"<h1>(.*?)</h1>\s*(<p class=\"updated\">.*?</p>)?", body, re.S)
@@ -259,7 +266,7 @@ def render(url, title, desc, body):
 <meta property="og:url" content="{DOMAIN}{url}">
 <link rel="stylesheet" href="/assets/style.css?v={CSS_VER}">
 <link rel="stylesheet" href="/assets/design.css?v={CSS_VER}">
-{AD}
+{FEED if url == "/" else ""}{AD}
 {GA}
 </head>
 <body>
@@ -269,7 +276,7 @@ def render(url, title, desc, body):
 </div></header>
 
 <main><div class="wrap">
-{crumb}{design.apply(url, hero + blockify(link_cards(main_part)))}{src}
+{crumb}{home(url, design.apply(url, hero + ("<!--SCJ-HERE-->" if url == "/" else "") + blockify(link_cards(main_part))))}{src}
 </div></main>
 
 <footer class="site"><div class="wrap foot"><div class="ft">
@@ -299,6 +306,7 @@ def main():
     sm.append("</urlset>")
     open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
     open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
+    jikkyo.feed()
     print("pages", len(urls))
     # 検索の語への答えの箱（tools/ctr-blocks.json）を最後に入れる。node が無い時は飛ばす（2026-12-22）
     import subprocess, shutil
